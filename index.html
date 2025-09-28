@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don't Waste Food</title>
+
+    <!-- CSS kamu sendiri -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrap CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="assets/logo_cocycle.png" alt="logo" width="150">
+        </div>
+
+        <nav id="navMenu">
+            <input type="text" id="searchBar" placeholder="Search..." onkeyup="searchContent()">
+            <a href="#home">Homepage</a>
+            <a href="#about">About Us</a>
+            <a href="#community">Community</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <img src="assets/hero_image.jpg" alt="hero image">
+        <h1>DON'T WASTE FOOD</h1>
+        <p>Issued in public interest</p>
+        <p class="content">Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+        <div class="cards">
+            <!-- Ganti div jadi button Bootstrap -->
+            <button class="btn btn-primary">Daftar Sebagai Konsumen</button>
+            <button class="btn btn-success">Daftar Sebagai Mitra</button>
+        </div>
+    </section>
+
+    <section class="impact" id="about">
+        <h2>About Us</h2>
+        <img class="img2" src="assets/about_us.jpg" alt="about us image">
+        <p class="content">Lorem ipsum dolor sit amet...</p>
+        <div class="impact-items">
+            <div class="impact-item">1000+ Pengguna</div>
+            <div class="impact-item">10+ Komunitas Lingkungan</div>
+            <div class="impact-item">100+ Mitra Bisnis</div>
+        </div>
+    </section>
+
+    <section class="community" id="community">
+        <h2>Our Community</h2>
+        <div class="community-items">
+            <div class="community-item">Bank Sampah</div>
+            <div class="community-item">Komunitas Kompos</div>
+            <div class="community-item">Zero Hunger</div>
+        </div>
+    </section>
+
+    <div class="faq-container" id="faq">
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">Bagaimana cara memastikan kualitas? <span class="toggle">+</span></div>
+            <div class="faq-answer">Kami memiliki standar ketat...</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">Di area mana saja layanan ini tersedia? <span class="toggle">+</span></div>
+            <div class="faq-answer">Layanan kami saat ini tersedia di Jabodetabek...</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">Bagaimana cara melaporkan masalah? <span class="toggle">+</span></div>
+            <div class="faq-answer">Anda dapat melaporkan masalah melalui email...</div>
+        </div>
+    </div>
+
+    <script src="script1.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-pMWG0Y3LhtNooHxjU6nO8kdzMFjQnblwZyFajzr5Tx3iK9YIdAapYPCmR3He9D6F" crossorigin="anonymous"></script>
+</body>
+</html>
